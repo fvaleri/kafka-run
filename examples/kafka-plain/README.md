@@ -44,7 +44,7 @@ bin/kafka-metadata-quorum.sh --bootstrap-server "$BOOTSTRAP" --command-config "$
 ```sh
 declare -A server6=([id]="6" [rep]="6006" [jmx]="7006" [did]="$(cat $TEST_DIR/server0/mdata/meta.properties | grep directory.id | awk -F'=' '{print $2}')")
 pkill -SIGTERM -ef "server6${ref[id]}"
-bin/kafka-metadata-quorum.sh --bootstrap-server "$BOOTSTRAP" remove-controller --controller-id "${server6[id]}" --controller-directory-id "${server6[did]}"
+bin/kafka-metadata-quorum.sh --bootstrap-server "$BOOTSTRAP" remove-controller --controller-id "${server6[id]}" --controller-directory-id "${server6[did]}" --unregister
 ```
 
 ## Add broker

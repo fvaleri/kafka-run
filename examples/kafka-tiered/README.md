@@ -97,6 +97,6 @@ bin/kafka-configs.sh --bootstrap-server "$BOOTSTRAP" --alter --entity-type topic
 
 ```sh
 cd -
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

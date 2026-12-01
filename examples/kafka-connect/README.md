@@ -98,6 +98,6 @@ curl -s -X PUT -H "Content-Type:application/json" http://localhost:8083/admin/lo
 
 ```sh
 cd -
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

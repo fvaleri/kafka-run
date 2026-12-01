@@ -156,6 +156,6 @@ wait-for-meta-sync "$DST_BOOTSTRAP" "$TEST_DIR"/kafka.properties
 ## Cleanup
 
 ```sh
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

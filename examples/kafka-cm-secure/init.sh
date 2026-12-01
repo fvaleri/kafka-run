@@ -319,8 +319,7 @@ EOF
 }
 
 test-setup() {
-  test-teardown
-  test-cleanup
+  test-teardown clean
   get-kafka https://github.com/apache/kafka.git 3.9.2 "$SRC_HOME"
   get-kafka https://github.com/showuon/kafka.git cm-20261120 "$DST_HOME"
   create-crt "$TEST_DIR"
@@ -392,12 +391,11 @@ test-teardown() {
   pkill -SIGKILL -ef "kafka.tools" ||true
   pkill -SIGKILL -ef "kafka.Kafka" ||true
   pkill -SIGKILL -ef "quorum.QuorumPeerMain" ||true
-}
-
-test-cleanup() {
-  read -r -p "Delete $TEST_DIR? [Y/n]: " confirm
-  if [[ -z "$confirm" || "${confirm^^}" == "Y" ]]; then
-    rm -rf -- "$TEST_DIR" && echo "DONE"
+  if [[ "${1-}" == "clean" ]]; then
+    read -r -p "Delete $TEST_DIR? [Y/n]: " confirm
+    if [[ -z "$confirm" || "${confirm^^}" == "Y" ]]; then
+      rm -rf -- "$TEST_DIR" && echo "DONE"
+    fi
   fi
 }
 

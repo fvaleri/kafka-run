@@ -30,6 +30,6 @@ bin/kafka-console-consumer.sh --bootstrap-server "$BOOTSTRAP" --topic my-topic -
 
 ```sh
 cd -
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

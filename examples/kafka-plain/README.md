@@ -69,6 +69,6 @@ bin/kafka-cluster.sh unregister --bootstrap-server "$BOOTSTRAP" --id "${server7[
 
 ```sh
 cd -
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

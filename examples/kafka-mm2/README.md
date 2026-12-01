@@ -183,6 +183,6 @@ bin/kafka-console-consumer.sh --bootstrap-server "$DST_BOOTSTRAP" \
 
 ```sh
 cd -
+# Add 'clean' parameter to also delete the test output dir
 test-teardown
-test-cleanup
 ```

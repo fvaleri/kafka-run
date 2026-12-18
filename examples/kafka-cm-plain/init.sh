@@ -213,7 +213,7 @@ EOF
 test-setup() {
   test-teardown
   get-kafka https://github.com/apache/kafka.git 3.9.2 "$SRC_HOME"
-  get-kafka https://github.com/showuon/kafka.git cm-20261212 "$DST_HOME"
+  get-kafka https://github.com/showuon/kafka.git cm-20261218 "$DST_HOME"
 
   echo "Starting Kafka 3.9.2 (ZK) as source cluster"
   cd "$SRC_HOME"

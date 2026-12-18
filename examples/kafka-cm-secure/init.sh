@@ -321,7 +321,7 @@ EOF
 test-setup() {
   test-teardown
   get-kafka https://github.com/apache/kafka.git 3.9.2 "$SRC_HOME"
-  get-kafka https://github.com/showuon/kafka.git cm-20261212 "$DST_HOME"
+  get-kafka https://github.com/showuon/kafka.git cm-20261218 "$DST_HOME"
   create-crt "$TEST_DIR"
   create-jks "$TEST_DIR"
 
